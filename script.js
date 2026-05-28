@@ -667,7 +667,7 @@ if (GiveBookButton) {
         let bookInStock = books.find(b => b.title === selectedBook);
 
         if (!bookInStock || Number(bookInStock.quantity) <= 0) {
-            alert(`Неможливо видати книгу "${selectedBook}". Усі екземпляри закінчилися (кількість = 0)!`);
+            alert(`Неможливо видати книгу "${selectedBook}". Усі екземпляри закінчилися!`);
             return;
         }
 
