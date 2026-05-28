@@ -761,9 +761,7 @@ function updateStatistics() {
         }
     });
 
-    let activeUsersArray = Object.values(visitorActivityMap)
-        .sort((a, b) => b.count - a.count)
-        .slice(0, 5);
+    let activeUsersArray = Object.values(visitorActivityMap).sort((a, b) => b.count - a.count).slice(0, 5);
 
     let activeUsersTableBody = document.querySelector(".stats-card:last-child tbody");
     if (activeUsersTableBody) {
