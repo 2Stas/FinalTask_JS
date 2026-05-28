@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibManager</title>
+    <link rel="icon" href="img/icons8-библиотека-100.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="containerVisitors">
+        <div class="header-container">
+            <img src="img/16934561.png" alt="logo">
+            <ul>
+                <li><a href="./index.html">Робота з книгами</a></li>
+                <li><a class="a1" href="./Visitors.html">Робота з відвідувачами</a></li>
+                <li><a href="./Cards.html">Робота з картками</a></li>
+                <li><a href="./Statistic.html">Статистика</a></li>
+            </ul>
+        </div>
+
+        <div class="body">
+            <div class="buttons-main flex">
+                <button class="ViewUsers VisitorsButtons MainButtons" type="button" id="ViewUsersShowButton">Переглянути список всіх відвідувачів</button>
+                <button class="AddUser VisitorsButtons MainButtons" type="button" id="AddVisitorShowButton">Додати нового відвідувача</button>
+                <button class="EditUser VisitorsButtons MainButtons" type="button" id="EditVisitorShowButton">Змінити існуючого відвідувача</button>
+            </div>
+            <div class="main-wrapper flex">
+                <div class="visitors-container flex">
+                    <div class="SearchVisitor-container">
+                        <input type="text" placeholder="Пошук відвідувача" class="SearchBook-input" id="SearchVisitorInput">
+                        <button type="button" class="SearchBook-button" id="SearchVisitorButton">Пошук</button>
+                        <select class="SearchBook-options" id="SearchVisitorOptions">
+                            <option value="" disabled selected>Оберіть критерій сортування</option>
+                            <option value="name">Ім'я</option>
+                            <option value="phoneNumber">Номер телефону</option>
+                            <option value="id">ID</option>
+                        </select>
+                    </div>
+                    
+                    <div class="visitors" id="VisitorList">
+                    </div>
+                </div>
+                    
+                <div class="AddVisitor-container">
+                    <input type="text" placeholder="Ім'я відвідувача" class="AddBook-input" id="AddVisitorName">
+                    <input type="text" placeholder="Номер телефону(123-456-789)" class="AddBook-input" id="AddVisitorPhone">
+                    <button type="button" class="AddBook-button" id="AddVisitorButton">Додати відвідувача</button>
+                </div>
+
+                <div class="EditVisitor-container">
+                    <select class="EditBook-options" id="EditVisitorOptions">
+                        <option value="" disabled selected>Оберіть відвідувача для редагування</option>
+                    </select>
+                    <input type="text" placeholder="Нове ім'я відвідувача" class="EditBook-input" id="EditVisitorName">
+                    <input type="text" placeholder="Новий номер телефону(123-456-789)" class="EditBook-input" id="EditVisitorPhone">
+                    <button type="button" class="EditBook-button" id="editVisitorButton">Змінити відвідувача</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

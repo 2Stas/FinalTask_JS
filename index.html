@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibManager</title>
+    <link rel="icon" href="img/icons8-библиотека-100.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header-container">
+            <img src="img/16934561.png" alt="logo">
+            <ul>
+                <li><a class="a1" href="./index.html">Робота з книгами</a></li>
+                <li><a href="./Visitors.html">Робота з відвідувачами</a></li>
+                <li><a href="./Cards.html">Робота з картками</a></li>
+                <li><a href="./Statistic.html">Статистика</a></li>
+            </ul>
+        </div>
+
+        <div class="body">
+            <div class="buttons-main flex">
+                <button class="ViewBooks MainButtons" id="ViewBookShowButton">Переглянути список усіх книг</button>
+                <button class="AddBook MainButtons" id="AddBookShowButton">Додати нову книгу</button>
+                <button class="EditBook MainButtons" id="EditBookShowButton">Змінити існуючу книгу</button>
+                <button class="DeleteBook MainButtons" id="DeleteShowBookButton">Видалити книгу</button>
+            </div>
+            <div class="main-wrapper flex">
+                <div id="book-quantity-toast" class="toast-notification">
+                    <p id="toast-text">Залишилося примірників: 0</p>
+                </div>
+                <div class="Books-container flex">
+                    <div class="SearchBook-container">
+                        <input type="text" placeholder="Пошук книги" class="SearchBook-input" id="SearchBookInput">
+                        <button class="SearchBook-button" id="SearchBookButton">Пошук</button>
+                        <select class="SearchBook-options" id="SearchBookOptions">
+                            <option value="" disabled selected>Оберіть критерій пошуку</option>
+                            <option value="title">Назва книги</option>
+                            <option value="author">Автор книги</option>
+                        </select>
+                        <select class="SearchBook-options" id="SearchBookSortOptions">
+                            <option value="" disabled selected>Сортувати за</option>
+                            <option value="title">Назва книги</option>
+                            <option value="author">Автор книги</option>
+                            <option value="quantity">Кількість екземплярів</option>
+                        </select>
+                    </div>
+                    
+                    <div class="Books" id="BookList">
+                        
+                    </div>
+                </div>
+
+                <div class="AddBook-container">
+                    <input type="text" placeholder="Назва книги" class="AddBook-input" id="AddBookTitle">
+                    <input type="text" placeholder="Автор книги" class="AddBook-input" id="AddBookAuthor">
+                    <input type="text" placeholder="Кількість екземплярів" class="AddBook-input" id="AddBookQuantity">
+                    <input type="file" id="AddBookImageInput" accept="image/*" style="display:none;">
+                    <button class="AddBook-button" id="AddBookPic">Додати Обкладинку книги</button>
+                    <button class="AddBook-button" id="addBookButton">Додати книгу</button>
+                </div>
+
+                <div class="EditBook-container">
+                    <select class="EditBook-options" id="EditBookSelect">
+                        <option value="" disabled selected>Оберіть книгу для редагування</option>
+                    </select>
+                    <input type="text" placeholder="Нова назва книги" class="EditBook-input" id="EditBookTitle">
+                    <input type="text" placeholder="Новий автор книги" class="EditBook-input" id="EditBookAuthor">
+                    <input type="text" placeholder="Нова кількість екземплярів" class="EditBook-input" id="EditBookQuantity">
+                    <input type="file" id="EditBookImageInput" accept="image/*" style="display:none;">
+                    <button class="EditBook-button" id="EditBookPic">Змінити обкладинку книги</button>
+                    <button class="EditBook-button" id="editBookButton">Змінити книгу</button>
+                </div>
+                
+                <div class="DeleteBook-container">
+                    <select class="DeleteBook-options" id="DeleteBookSelect">
+                        <option value="" disabled selected>Оберіть книгу для видалення</option>
+                    </select>
+                    <button class="DeleteBook-button" id="deleteBookButton">Видалити книгу</button>
+                </div>
+
+
+            </div>
+            
+        </div>
+
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

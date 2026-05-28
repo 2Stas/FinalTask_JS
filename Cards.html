@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibManager</title>
+    <link rel="icon" href="img/icons8-библиотека-100.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="containerCards">
+        <div class="header-container">
+            <img src="img/16934561.png" alt="logo">
+            <ul>
+                <li><a href="./index.html">Робота з книгами</a></li>
+                <li><a href="./Visitors.html">Робота з відвідувачами</a></li>
+                <li><a class="a1" href="./Cards.html">Робота з картками</a></li>
+                <li><a href="./Statistic.html">Статистика</a></li>
+            </ul>
+        </div>
+
+        <div class="body">
+            <div class="GiveBook flex">
+                <h2>Видача книги</h2>
+                <div class="GiveBook-Visitor-Input">
+                    <p class="GiveBook-Visitor-Label">Виберіть відвідувача</p>
+                    <select class="GiveBook-Visitor-Select">
+                        <option value="" disabled selected>Оберіть відвідувача</option>
+                    </select>
+                </div>
+                <div class="GiveBook-Book-Input">
+                    <p class="GiveBook-Book-Label">Виберіть книгу</p>
+                    <select class="GiveBook-Book-Select">
+                        <option value="" disabled selected>Оберіть книгу</option>
+                    </select>
+                </div>
+                <div class="GiveBook-Button-Container flex">
+                    <div class="GiveBook-Date-Input">
+                        <p class="GiveBook-Date-Label">Дата видачі</p>
+                        <p type="date" class="GiveBook-Date-Field"></p>
+                    </div>
+                    <button class="GiveBook-Button">Видати книгу</button>
+                </div>
+            </div>
+            <div class="ActiveCards flex">
+                <h2>Активні картки</h2>
+                <div class="ActiveCards-List flex">
+                    <table class="ActiveCards-Table">
+                        <thead>
+                            <tr>
+                                <th>ID<br>картки</th>
+                                <th>Назва книги</th>
+                                <th>Ім'я відвідувача</th>
+                                <th>Дата видачі</th>
+                                <th>Дата повернення</th>
+                            </tr>
+                        </thead>
+                        <tbody class="ActiveCards-TableBody">
+                        </tbody>
+                </div> 
+        </div>
+        
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

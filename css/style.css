@@ -1,0 +1,538 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.flex{
+    display: flex;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: #f9d7b4;
+}
+.container, .containerVisitors, .containerCards, .containerStatistics{
+    width:100%;
+    height: 100vh; 
+    background: linear-gradient(45deg, #DBB9A3 0%, #EA8E51 100%);
+}
+.containerVisitors{
+    background: linear-gradient(90deg, #8E6C55 20%, #FFB17E 100%);
+}
+.containerCards{
+    background: linear-gradient(90deg, #F5D6B8 0%, #705032 100%);
+}
+.containerStatistics{
+    background: linear-gradient(180deg, #FFE4CB 0%, #CF8948 100%);
+}
+.header-container{
+    width:100%;
+    height: 122px;
+    background-color:#D6B074;
+    border-bottom: #000000 solid 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    img{
+        width:89px;
+        height: 89px;
+        margin-left: 42px;
+    }
+    ul{
+        display: flex;
+        list-style: none;
+        margin-left: 100px;
+        li{
+            .a1{
+                color:#70350E;
+            }
+            a{
+                text-decoration: none;
+                margin-right: 69px;
+                font-size: 20px;
+                font-weight: 500;
+                color: #FFE8D3;
+                cursor: pointer;
+            }
+        }
+    }
+}
+.body{
+    display:flex;
+    width:100%;
+    height: 700px;
+    align-items: center;
+    justify-content: space-evenly;
+    gap:15px;
+
+    .main-wrapper{
+        gap:20px;
+        flex-direction: column;
+    }
+    
+    .buttons-main{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap:78px;
+        width:290px;
+        height: 690px;
+        margin-top: 7px;
+        margin-left:7px;
+        background: #0000007f;
+        border-radius:50px;
+        box-shadow: 0 24px 50px rgba(0, 0, 0, 0.14);
+        .ViewBooks,.ViewUsers{
+            margin-top: 15px;
+        }
+        .MainButtons{
+            width: 230px;
+            height: 99px;
+            background: #E69A54;
+            border: none;
+            border-radius: 30px;
+            color: #fff3e7;
+            font-size: 20px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+        .VisitorsButtons{
+            width:225px;
+            height:130px;
+        }
+    }
+    .visitors-container, .Books-container{
+        width: 900px;
+        padding: 15px;
+
+        flex-direction: column;
+        gap: 20px;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        border-radius: 25px;
+        background: #70350ec0;
+        box-shadow: 0 24px 50px rgba(0, 0, 0, 0.14);
+
+        
+        .SearchBook-input{
+            width:300px;
+            height:18px;
+        }
+        .SearchBook-button{
+            width: 120px;
+            height: 18px;
+            background: #E69A54;
+            border: none;
+            border-radius: 30px;
+            color: #fff3e7;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+        .SearchBook-options{
+            text-align: center;
+            width: 210px;
+            height: 18px;
+            background: #DDB193;
+            border-radius: 10px;
+        }
+    }
+    .visitors, .Books{
+        display: flex;
+        gap: 20px;
+    }
+    .visitor-card, .Book-card{
+        min-width: 150px;
+        height: 150px;
+
+        flex-shrink: 0;
+
+        background: burlywood;
+        border-radius: 20px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .visitor-card p {
+        margin: 5px 0;
+        color: #3d1f0d;
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .visitor-card .id {
+        font-size: 14px;
+        opacity: 0.8;
+    }
+
+    .visitor-card .name {
+        font-weight: 700;
+        font-size: 18px;
+    }
+
+    .visitor-card .phoneNumber {
+        font-size: 15px;
+    }
+
+    .Book-card img{
+        padding: 10px;
+        width: 150px;
+        height: 107px;
+    }
+    .book-title-author{
+        width: 100%;
+        padding: 5px;
+        background: rgba(0, 0, 0, 0.5);
+        border-radius: 0 0 20px 20px;
+        color: #fff3e7;
+        font-size: 14px;
+        text-align: center;
+    }
+    .AddBook-container, .AddVisitor-container{
+        flex-wrap: wrap;
+        width: 900px;
+        padding: 15px;
+
+        display: flex;
+        gap: 20px;
+        align-content: center;
+
+        border-radius: 25px;
+        background: #70350ec0;
+        box-shadow: 0 24px 50px rgba(0, 0, 0, 0.14);
+        .AddBook-input{
+            width:400px;
+            height:35px;
+        }
+        .AddBook-button{
+            width: 190px;
+            height: 37px;
+            background: #E69A54;
+            border: none;
+            border-radius: 30px;
+            color: #fff3e7;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+    }
+    .EditBook-container, .EditVisitor-container{
+        flex-wrap: wrap;
+        width: 900px;
+        padding: 15px;
+
+        display: flex;
+        gap: 20px;
+        align-content: center;
+
+        border-radius: 25px;
+        background: #70350ec0;
+        box-shadow: 0 24px 50px rgba(0, 0, 0, 0.14);
+        .EditBook-input{
+            width:400px;
+            height:35px;
+        }
+        .EditBook-options{
+            width: 400px;
+            height: 35px;
+            background: #DDB193;
+            border-radius: 10px;
+        }
+        .EditBook-button{
+            width: 402px;
+            height: 37px;
+            background: #E69A54;
+            border: none;
+            border-radius: 30px;
+            color: #fff3e7;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+    }
+    .DeleteBook-container{
+        width: 900px;
+        padding: 15px;
+
+        display: flex;
+        gap: 20px;
+
+        border-radius: 25px;
+        background: #70350ec0;
+        box-shadow: 0 24px 50px rgba(0, 0, 0, 0.14);
+
+        .DeleteBook-options{
+            width: 400px;
+            height: 35px;
+            background: #DDB193;
+            border-radius: 10px;
+        }
+        .DeleteBook-button{
+            width: 402px;
+            height: 37px;
+            background: #E69A54;
+            border: none;
+            border-radius: 30px;
+            color: #fff3e7;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+    }
+
+    .GiveBook{
+        flex-direction: column;
+        align-items: center;
+        width:485px;
+        height: 451px;
+        background: #ffb06691;
+        border-radius: 30px;
+        gap:40px;
+        h2{
+            font-size:36px;
+            font-weight: normal;
+        }
+        .GiveBook-Button-Container{
+            gap:35px;
+            justify-content: center;
+            align-items: center;
+        }
+        .GiveBook-Visitor-Label, .GiveBook-Book-Label, .GiveBook-Date-Label{
+            padding-left: 10px;
+            font-size: 20px;
+        }
+        .GiveBook-Visitor-Select, .GiveBook-Book-Select{
+            width: 433px;
+            height: 53px;
+            font-size:20px;
+            background: #FFB17E;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+        .GiveBook-Date-Field{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width:183px;
+            height: 53px;
+            font-size: 20px;
+            background: #FFB17E;
+            border-radius: 20px;
+            border:none;
+        }
+        .GiveBook-Button{
+            margin-top:25px;
+            width: 220px;
+            height: 53px;
+            background: #9A5E35;
+            border: none;
+            border-radius: 30px;
+            color: #fff3e7;
+            font-size: 20px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+    }
+
+    .ActiveCards{
+        flex-direction: column;
+        border-collapse:collapse;
+        width:749px;
+        height:599px;
+        background: #ffb06691;
+        border-radius:30px;
+        box-shadow: 0 24px 50px rgba(0, 0, 0, 0.14);
+        align-items: center;
+        h2{
+            font-size:36px;
+            font-weight: normal;
+        }
+        th, td{
+            padding:15px;
+            text-align: center;
+            
+        }
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            overflow: hidden;
+            border-radius: 20px;
+            background:#cb8745;
+            
+        }
+        button{
+            height: 27px;
+            background: #9A5E35;
+            border: none;
+            border-radius: 30px;
+            color: #fff3e7;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+
+        }
+        .ActiveCards-List{
+            
+            overflow-y: auto;
+            max-height: 500px;
+        }
+
+    }
+
+}
+
+.containerStatistics {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.header-container {
+    width: 100%;
+    height: 122px;
+    background-color: #D6B074;
+    border-bottom: 1px solid #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 30px;
+    gap: 36px;
+}
+
+.header-container img {
+    width: 89px;
+    height: 89px;
+}
+
+.header-container ul {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.header-container ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+    color: #FFE8D3;
+}
+
+.header-container ul li a.a1 {
+    color: #70350E;
+}
+
+.statistics-main {
+    width: min(1160px, 100%);
+    padding: 40px 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+
+
+.statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.stats-card {
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 30px;
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.14);
+    padding: 28px;
+    backdrop-filter: blur(12px);
+}
+
+.stats-card h2 {
+    margin-bottom: 22px;
+    font-size: 32px;
+    font-weight: 600;
+    color: #3d1f0d;
+}
+
+.stats-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #fff3e7;
+}
+
+.stats-table thead th {
+    padding: 16px 18px;
+    font-size: 18px;
+    font-weight: 600;
+    background: rgba(0, 0, 0, 0.18);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.32);
+}
+
+.stats-table tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.stats-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.stats-table tbody td {
+    padding: 18px 16px;
+    font-size: 17px;
+}
+
+.cover-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cover-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 18px;
+    object-fit: cover;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+}
+
+.table-row:nth-child(odd) {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.table-row:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+
+.toast-notification {
+    position: fixed;
+    top: -100px;
+    left: 51%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    transition: top 0.4s ease-in-out, opacity 0.4s ease-in-out;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.toast-notification.show {
+    top: 30px; 
+    opacity: 1;
+}
